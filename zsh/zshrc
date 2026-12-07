@@ -70,7 +70,7 @@ unsetopt HASH_DIRS
 # doc: man zshbuiltins
 hash -d docs=$HOME/Documents
 hash -d desk=$HOME/Desktop
-hash -d pro=$HOME/Desktop/projects
+hash -d pro=$HOME/projects
 hash -d res=$HOME/Desktop/research
 hash -d dl=$HOME/Downloads
 
@@ -121,11 +121,13 @@ alias sued='sudoedit'
 alias help='run-help'
 alias py='env python3'
 alias python='env python3'
+alias term='tmux new -As term'
 
 # Edit Configs 
 alias vivim="vi $HOME/.vim/vimrc"
 alias vizsh="vi $HOME/.zshrc"
 alias vissh="vi $HOME/.ssh/config"
+alias vitmux="vi $HOME/.tmux.conf"
 alias rezsh="source $HOME/.zshrc" 
 
 # }}} 

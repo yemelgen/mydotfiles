@@ -21,3 +21,5 @@ RC="$HOME/.etc"
 #[ ! -e $HOME/.xinitrc -o -h $HOME/.xinitrc ] && ln -sfn $RC/x11/xinitrc $HOME/.xinitrc
 
 [ ! -e $HOME/.config/pycodestyle -o -h $HOME/.config/pycodestyle ] && ln -sfn $RC/pylsp/pycodestyle $HOME/.config/pycodestyle
+
+[ ! -e $HOME/.config/ghostty -o -h $HOME/.config/ghostty ] && ln -sfn $RC/ghostty $HOME/.config/ghostty

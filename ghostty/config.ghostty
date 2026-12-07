@@ -1,0 +1,83 @@
+# Ghostty as a plain window for tmux: tmux owns the tabs, splits and keys.
+
+# Colours: point at another file in colors/, then Cmd+Ctrl+R
+config-file = colors/urxvt
+
+font-family = SF Mono
+font-size = 14
+window-width = 160
+window-height = 55
+
+# Every window attaches to the tmux session
+command = /opt/homebrew/bin/tmux new -As local
+# tmux.conf sets RGB for this TERM, and remote hosts already know it
+term = xterm-256color
+confirm-close-surface = false
+macos-option-as-alt = true
+
+# Keys: drop Ghostty's shortcuts, keep a few, and make Cmd send Meta for
+# every root binding in tmux.conf. Cmd+V stays paste.
+keybind = clear
+keybind = super+c=copy_to_clipboard
+keybind = super+v=paste_from_clipboard
+keybind = super+enter=toggle_fullscreen
+keybind = super+ctrl+equal=increase_font_size:1
+keybind = super+ctrl+minus=decrease_font_size:1
+keybind = super+ctrl+digit_0=reset_font_size
+keybind = super+ctrl+r=reload_config
+
+keybind = super+backquote=text:\x1b`
+keybind = super+shift+semicolon=text:\x1b:
+keybind = super+z=text:\x1bz
+keybind = super+ctrl+z=text:\x1b\x1a
+
+keybind = super+w=text:\x1bw
+keybind = super+t=text:\x1bt
+keybind = super+backslash=text:\x1b\\
+keybind = super+quote=text:\x1b'
+keybind = super+q=text:\x1bq
+keybind = super+shift+r=text:\x1bR
+
+keybind = super+h=text:\x1bh
+keybind = super+j=text:\x1bj
+keybind = super+k=text:\x1bk
+keybind = super+l=text:\x1bl
+keybind = super+shift+h=text:\x1bH
+keybind = super+shift+j=text:\x1bJ
+keybind = super+shift+k=text:\x1bK
+keybind = super+shift+l=text:\x1bL
+keybind = super+bracket_left=text:\x1b[
+keybind = super+bracket_right=text:\x1b]
+keybind = super+shift+digit_6=text:\x1b^
+keybind = super+a=text:\x1ba
+
+keybind = super+digit_1=text:\x1b1
+keybind = super+digit_2=text:\x1b2
+keybind = super+digit_3=text:\x1b3
+keybind = super+digit_4=text:\x1b4
+keybind = super+digit_5=text:\x1b5
+keybind = super+digit_6=text:\x1b6
+keybind = super+digit_7=text:\x1b7
+keybind = super+digit_8=text:\x1b8
+keybind = super+digit_9=text:\x1b9
+keybind = super+digit_0=text:\x1b0
+
+keybind = super+comma=text:\x1b,
+keybind = super+period=text:\x1b.
+keybind = super+minus=text:\x1b-
+keybind = super+equal=text:\x1b=
+keybind = super+shift+comma=text:\x1b<
+keybind = super+shift+period=text:\x1b>
+keybind = super+shift+minus=text:\x1b_
+keybind = super+shift+equal=text:\x1b+
+
+keybind = super+y=text:\x1by
+keybind = super+shift+y=text:\x1bY
+keybind = super+o=text:\x1bo
+keybind = super+shift+o=text:\x1bO
+
+keybind = super+n=text:\x1bn
+keybind = super+p=text:\x1bp
+keybind = super+b=text:\x1bb
+keybind = super+shift+N=text:\x1bN
+keybind = super+shift+P=text:\x1bP

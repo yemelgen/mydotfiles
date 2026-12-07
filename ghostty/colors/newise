@@ -1,0 +1,7 @@
+# The Terminal.app "Newise" profile; the 16 colours stay Ghostty's defaults
+background = #1e1e1e
+foreground = #aaaaaa
+cursor-color = #cc9933
+# Terminal's selection at 50% over the background
+selection-background = #735a28
+selection-foreground = cell-foreground

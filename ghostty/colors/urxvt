@@ -1,0 +1,21 @@
+# The old Linux URxvt/xterm colours from x11/Xresources
+background = #111111
+foreground = #999999
+cursor-color = #cc9933
+
+palette = 0=#444444
+palette = 1=#993333
+palette = 2=#66cc66
+palette = 3=#ffcc99
+palette = 4=#336699
+palette = 5=#cc99cc
+palette = 6=#99cccc
+palette = 7=#dddddd
+palette = 8=#669966
+palette = 9=#cc9999
+palette = 10=#cccc99
+palette = 11=#ffff99
+palette = 12=#99ccff
+palette = 13=#ff99cc
+palette = 14=#99ffff
+palette = 15=#ffffff

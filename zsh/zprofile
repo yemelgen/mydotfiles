@@ -1,9 +1,12 @@
+# The following lines were added by Docker Desktop to add commands to your PATH.
+export PATH="$PATH:/Users/yemel/.docker/bin"
+# End of Docker Desktop section.
 
 # Setting Brew
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
 # Setting PATH 
-PATH="/Library/Frameworks/Python.framework/Versions/3.12/bin:${PATH}"
+PATH="/Library/Frameworks/Python.framework/Versions/3.14/bin:${PATH}"
 PATH="/Applications/Visual Studio Code.app/Contents/Resources/app/bin:${PATH}"
 PATH="$HOME/.local/bin:$HOME/bin:/sbin:/usr/sbin:${PATH}"
 export PATH
